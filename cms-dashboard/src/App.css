@@ -1,0 +1,97 @@
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+.cms-dashboard {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+h1 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.status-bar {
+  text-align: center;
+  padding: 10px;
+  background-color: #e9ecef;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  font-size: 1.1em;
+}
+
+/* Table Styling */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+thead th {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Specific Cell Styles */
+.violation-row {
+  font-weight: 500;
+  color: #dc3545; /* Red for violation */
+}
+
+.car-id {
+  font-weight: bold;
+  color: #333;
+}
+
+.speed-value, .margin-value {
+  font-size: 1.1em;
+}
+
+.location-data {
+  font-size: 0.9em;
+  color: #6c757d;
+}
+
+.no-violations {
+    text-align: center;
+    padding: 50px;
+    font-size: 1.2em;
+    color: #6c757d;
+}
+
+.loading, .error {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.error {
+    color: #dc3545;
+}
